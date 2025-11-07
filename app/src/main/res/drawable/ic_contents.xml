@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="27dp"
+    android:height="50dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960"
+    android:tint="#000000"
+    android:autoMirrored="true">
+
+    <!-- 圆角外框（描边） -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#000000"
+        android:strokeWidth="50"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M200,180
+                          Q160,180 130,210
+                          Q100,240 100,280
+                          L100,680
+                          Q100,720 130,750
+                          Q160,780 200,780
+                          L760,780
+                          Q800,780 830,750
+                          Q860,720 860,680
+                          L860,280
+                          Q860,240 830,210
+                          Q800,180 760,180
+                          Z" />
+
+    <!-- 第一条横线（细，圆端） -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="40"
+        android:strokeLineCap="round"
+        android:pathData="M300,380 L660,380" />
+
+    <!-- 第二条横线（细，圆端） -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="40"
+        android:strokeLineCap="round"
+        android:pathData="M300,480 L660,480" />
+
+</vector>

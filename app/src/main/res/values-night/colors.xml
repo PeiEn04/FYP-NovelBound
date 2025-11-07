@@ -1,0 +1,6 @@
+<resources>
+    <color name="brown01">#1A1A1A</color>   <!-- Very dark background for main content -->
+    <color name="brown02">#2B2B2B</color>   <!-- Slightly lighter dark background for header -->
+    <color name="gray04">#B3B3B3</color>    <!-- Muted gray for main text -->
+    <color name="white">#FFFFFF</color>     <!-- White for any text that needs high contrast -->
+</resources>

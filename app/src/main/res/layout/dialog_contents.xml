@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_bottomsheet_rounded"
+    android:clipToOutline="true"
+    android:paddingHorizontal="16dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="16dp">
+
+    <!-- 顶部 Tabs：Contents / Notes -->
+    <LinearLayout
+        android:id="@+id/tabContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="10dp">
+
+        <TextView
+            android:id="@+id/tabContents"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Contents"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:paddingEnd="16dp" />
+
+        <TextView
+            android:id="@+id/tabNotes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Notes"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/gray01"
+            android:paddingStart="16dp" />
+    </LinearLayout>
+
+    <!-- 滚动区域 -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="15dp">
+
+        <!-- 重要：End of Book 放到这个容器内，才能“黏在章节后面” -->
+        <LinearLayout
+            android:id="@+id/chapterListContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- 章节条目会在代码里一个个 addView 进来 -->
+
+            <!-- “End of Book” 提示，天然位于容器末尾 -->
+            <TextView
+                android:id="@+id/endOfBook"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="End of Book"
+                android:textSize="16sp"
+                android:textColor="@color/brown02"
+                android:layout_marginTop="10dp"
+                android:layout_gravity="center_horizontal" />
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

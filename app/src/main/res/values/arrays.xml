@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Font selector options -->
+    <string-array name="font_names">
+        <item>Sans</item>
+        <item>Serif</item>
+        <item>Monospace</item>
+        <item>Cursive</item>
+    </string-array>
+
+    <string-array name="search_sort_options">
+        <item>Most Popular</item>
+        <item>Newest</item>
+        <item>Rating</item>
+    </string-array>
+
+    <string-array name="search_type_options">
+        <item>Book Title</item>
+        <item>Author Name</item>
+        <item>Keywords</item>
+    </string-array>
+
+</resources>

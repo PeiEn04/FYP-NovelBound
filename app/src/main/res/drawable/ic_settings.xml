@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960"
+    android:tint="#000000">
+
+    <!-- 正六边形（旋转90°，上下是平边） -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#000000"
+        android:strokeWidth="50"
+        android:strokeLineJoin="round"
+        android:pathData="
+            M820,480
+            Q820,490 810,500
+            L660,780
+            Q650,800 620,800
+            L340,800
+            Q310,800 300,780
+            L150,500
+            Q140,490 140,480
+            Q140,470 150,460
+            L300,180
+            Q310,160 340,160
+            L620,160
+            Q650,160 660,180
+            L810,460
+            Q820,470 820,480Z" />
+
+    <!-- 中间的空心圆 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#000000"
+        android:strokeWidth="45"
+        android:pathData="
+            M480,480
+            m-110,0
+            a110,110 0 1,0 220,0
+            a110,110 0 1,0 -220,0" />
+</vector>

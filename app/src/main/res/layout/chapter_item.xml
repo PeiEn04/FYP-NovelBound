@@ -1,0 +1,27 @@
+<!-- item_chapter.xml -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp">
+
+    <!-- Chapter Title -->
+    <TextView
+        android:id="@+id/chapterTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Chapter Title"
+        android:textSize="16sp"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp" />
+
+    <!-- CheckBox for Selection Mode, aligned to the right of the title -->
+    <CheckBox
+        android:id="@+id/checkbox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone" /> <!-- Initially hidden, visible in selection mode -->
+
+</LinearLayout>

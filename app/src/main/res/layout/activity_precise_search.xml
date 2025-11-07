@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/preciseDrawer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="@color/brown04">
+
+    <!-- ================= 主内容区 ================= -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/contentRoot"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- 顶部：返回 + 标题（去掉 Clear） -->
+        <LinearLayout
+            android:id="@+id/topBar"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:gravity="center_vertical"
+            android:paddingStart="8dp"
+            android:paddingEnd="12dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_back"
+                app:tint="@color/black" />
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Advanced Search"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="@color/black"/>
+
+            <TextView
+                android:id="@+id/btnClearAllTop"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Clear"
+                android:textSize="13sp"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="6dp"
+                android:background="@drawable/shape_button02"
+                android:textColor="@color/black"/>
+
+        </LinearLayout>
+
+        <!-- 5 行可点（已移除 Tags 行） -->
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/content_scroll"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:fillViewport="true"
+            app:layout_constraintTop_toBottomOf="@id/topBar"
+            app:layout_constraintBottom_toTopOf="@id/bottomBar"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <!-- Publication Time -->
+                <include
+                    android:id="@+id/rowPubTime"
+                    layout="@layout/view_filter_row" />
+                <TextView
+                    android:id="@+id/__hint_pubtime"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:text="Publication Time"
+                    android:visibility="gone"/>
+
+                <!-- Last Updated -->
+                <include
+                    android:id="@+id/rowLastUpdated"
+                    layout="@layout/view_filter_row" />
+                <TextView
+                    android:id="@+id/__hint_last"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:text="Last Updated"
+                    android:visibility="gone"/>
+
+                <!-- Progress -->
+                <include
+                    android:id="@+id/rowProgress"
+                    layout="@layout/view_filter_row" />
+                <TextView
+                    android:id="@+id/__hint_progress"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:text="Progress"
+                    android:visibility="gone"/>
+
+                <!-- Length -->
+                <include
+                    android:id="@+id/rowLength"
+                    layout="@layout/view_filter_row" />
+                <TextView
+                    android:id="@+id/__hint_length"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:text="Length"
+                    android:visibility="gone"/>
+
+                <!-- Category -->
+                <include
+                    android:id="@+id/rowCategory"
+                    layout="@layout/view_filter_row" />
+                <TextView
+                    android:id="@+id/__hint_category"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:text="Category"
+                    android:visibility="gone"/>
+
+                <!-- 已移除：Tags 行与 __hint_tags -->
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <!-- 底部 Search -->
+        <LinearLayout
+            android:id="@+id/bottomBar"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:gravity="center"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <TextView
+                android:id="@+id/btnSearch"
+                android:layout_width="200dp"
+                android:layout_height="44dp"
+                android:gravity="center"
+                android:text="Search"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:background="@drawable/bg_orange_pill"
+                android:backgroundTint="@color/orange05"/>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- ================= 右侧抽屉：只显示当前分区 ================= -->
+    <LinearLayout
+        android:id="@+id/drawerFilters"
+        android:layout_width="320dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="end"
+        android:orientation="vertical"
+        android:background="@color/white">
+
+        <!-- 抽屉顶部 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="8dp">
+
+            <TextView
+                android:id="@+id/sectionTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Filters"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="@color/black"/>
+
+            <ImageButton
+                android:id="@+id/btnCloseDrawer"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_chevron_left"
+                app:tint="@color/black" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/gray04"/>
+
+        <!-- 抽屉里保留 5 组 Chips（已移除 Tags） -->
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/drawerScroll"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:id="@+id/drawerContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- Publication Time（多选） -->
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/chipPubTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:singleSelection="false"
+                    app:chipSpacingHorizontal="8dp"
+                    app:chipSpacingVertical="8dp"
+                    android:visibility="gone">
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Last 7 days"/>
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Last 2 months"/>
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Last 6 months"/>
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Last 1 year"/>
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="2025"/>
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="2024"/>
+                </com.google.android.material.chip.ChipGroup>
+
+                <!-- Last Updated（多选） -->
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/chipLastUpdated"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:singleSelection="false"
+                    app:chipSpacingHorizontal="8dp"
+                    app:chipSpacingVertical="8dp"
+                    android:visibility="gone">
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Within 3 days"/>
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Within 1 week"/>
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Within 1 month"/>
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Within 3 months"/>
+                </com.google.android.material.chip.ChipGroup>
+
+                <!-- Progress（多选） -->
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/chipProgress"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:singleSelection="false"
+                    app:chipSpacingHorizontal="8dp"
+                    app:chipSpacingVertical="8dp"
+                    android:visibility="gone">
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Ongoing"/>
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Completed"/>
+                </com.google.android.material.chip.ChipGroup>
+
+                <!-- Length（多选） -->
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/chipLength"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:singleSelection="false"
+                    app:chipSpacingHorizontal="8dp"
+                    app:chipSpacingVertical="8dp"
+                    android:visibility="gone">
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Below 10k"/>
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="10k – 300k"/>
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Above 300k"/>
+                </com.google.android.material.chip.ChipGroup>
+
+                <!-- Category（多选） -->
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/chipCategory"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:singleSelection="false"
+                    app:chipSpacingHorizontal="8dp"
+                    app:chipSpacingVertical="8dp"
+                    android:visibility="gone">
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Romance" />
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Fanfiction" />
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Historical Fiction" />
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Fantasy" />
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Horror" />
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Poetry" />
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Humor" />
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Paranormal" />
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Mystery" />
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Adventure" />
+                    <com.google.android.material.chip.Chip style="@style/FilterChip" android:text="Contemporary Lit" />
+                </com.google.android.material.chip.ChipGroup>
+
+                <!-- 已移除：Tags ChipGroup -->
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="16dp"/>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <!-- 只有 Apply -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:gravity="center"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/btnApplyDrawer"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:gravity="center"
+                android:text="Apply"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:background="@drawable/bg_orange_pill"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</androidx.drawerlayout.widget.DrawerLayout>

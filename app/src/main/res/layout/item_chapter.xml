@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingVertical="6dp">
+
+    <!-- 章节标题 -->
+    <TextView
+        android:id="@+id/chapterTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chapter 1"
+        android:textColor="@color/black"
+        android:textSize="16sp" />
+
+    <!-- 字数与时间 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="2dp">
+
+        <TextView
+            android:id="@+id/chapterWordCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1000 words"
+            android:textColor="@color/gray01"
+            android:textSize="12sp"
+            android:layout_marginRight="40dp"/>
+
+        <TextView
+            android:id="@+id/chapterTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="6-1 11:00"
+            android:textColor="@color/gray01"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- 灰色分隔线 -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_marginTop="10dp"
+        android:background="@color/gray04"/>
+</LinearLayout>

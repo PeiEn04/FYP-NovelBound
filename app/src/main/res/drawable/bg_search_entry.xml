@@ -1,0 +1,5 @@
+<!-- res/drawable/bg_search_entry.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <corners android:radius="12dp"/>
+    <solid android:color="#FFF5F5F5"/>
+</shape>

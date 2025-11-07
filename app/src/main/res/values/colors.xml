@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="yellow">#FAF7E0</color>
+    <color name="purple">#BD9FF4</color>
+    <color name="pink">#EF8686</color>
+    <color name="purple200">#FFBB86FC</color>
+    <color name="purple300">#9B72CE</color>
+    <color name="purple500">#FF6200EE</color>
+    <color name="purple600">#772CE2</color>
+    <color name="purple700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="gray01">#818181</color>
+    <color name="gray02">#518BA6</color>
+    <color name="gray03">#B4D7E7</color>
+    <color name="gray04">#D3D3D3</color>
+    <color name="gray05">#E7E7E7</color>
+    <color name="gray06">#4A4848</color>
+    <color name="gray07">#888888</color>
+    <color name="gray08">#E4E4E4</color>
+    <color name="brown01">#DCD4C3</color>
+    <color name="brown02">#716A5B</color>
+    <color name="brown03">#F5E9DD</color>
+    <color name="brown04">#FFF8F1</color>
+    <color name="brown05">#C9AB8D</color>
+    <color name="orange01">#F14D1A</color>
+    <color name="orange02">#FFBB00</color>
+    <color name="orange03">#FFFAF4</color>
+    <color name="orange04">#F9A88F</color>
+    <color name="orange05">#F4C89C</color>
+    <color name="orange06">#FFF9F2</color>
+    <color name="blue01">#6299FF</color>
+
+</resources>

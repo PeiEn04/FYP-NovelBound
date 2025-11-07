@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bottom_panel"
+    android:layout_width="match_parent"
+    android:layout_height="72dp"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:background="@android:color/white">
+
+    <!-- ===== Feature ===== -->
+    <LinearLayout
+        android:id="@+id/featureButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="6dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackgroundBorderless"
+        android:background="@drawable/selector_tab_container_bg">
+
+        <!-- 图标容器：去掉背景，避免双重高亮 -->
+        <FrameLayout
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:gravity="center"
+            android:duplicateParentState="true">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_compass"
+                android:scaleType="centerInside"
+                android:layout_gravity="center"
+                android:duplicateParentState="true"/>
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Feature"
+            android:textSize="12sp"
+            android:textColor="@color/black"
+            android:duplicateParentState="true"/>
+    </LinearLayout>
+
+    <!-- ===== Category ===== -->
+    <LinearLayout
+        android:id="@+id/categoryButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="6dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackgroundBorderless"
+        android:background="@drawable/selector_tab_container_bg">
+
+        <FrameLayout
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:gravity="center"
+            android:duplicateParentState="true">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_grid"
+                android:scaleType="centerInside"
+                android:layout_gravity="center"
+                android:duplicateParentState="true"/>
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Category"
+            android:textSize="12sp"
+            android:textColor="@color/black"
+            android:duplicateParentState="true"/>
+    </LinearLayout>
+
+    <!-- ===== Library（48x45 / 图标38dp）===== -->
+    <LinearLayout
+        android:id="@+id/libraryButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="6dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackgroundBorderless"
+        android:background="@drawable/selector_tab_container_bg">
+
+        <FrameLayout
+            android:layout_width="48dp"
+            android:layout_height="45dp"
+            android:gravity="center"
+            android:duplicateParentState="true">
+
+            <ImageView
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:src="@drawable/ic_book_outline"
+                android:scaleType="fitCenter"
+                android:layout_gravity="center"
+                android:duplicateParentState="true"/>
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Library"
+            android:textSize="12sp"
+            android:textColor="@color/black"
+            android:duplicateParentState="true"/>
+    </LinearLayout>
+
+    <!-- ===== Me（48x48 / 图标32dp）===== -->
+    <LinearLayout
+        android:id="@+id/meButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="6dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackgroundBorderless"
+        android:background="@drawable/selector_tab_container_bg">
+
+        <FrameLayout
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:gravity="center"
+            android:duplicateParentState="true">
+
+            <ImageView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_person_outline"
+                android:scaleType="centerInside"
+                android:layout_gravity="center"
+                android:duplicateParentState="true"/>
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Me"
+            android:textSize="12sp"
+            android:textColor="@color/black"
+            android:layout_marginTop="-2dp"
+            android:duplicateParentState="true"/>
+    </LinearLayout>
+</LinearLayout>

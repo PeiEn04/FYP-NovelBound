@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/brown04">
+
+    <!-- 可滚动的内容 -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/content_scroll"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/bottom_nav_include"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/titleTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Categories"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/black" />
+
+            <!-- Chip 区域 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="vertical">
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/chipGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:chipSpacingHorizontal="16dp"
+                    app:chipSpacingVertical="12dp">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipRomance"
+                    style="@style/CategoryChipStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Romance"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipFanfiction"
+                    style="@style/CategoryChipStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Fanfiction"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipHistoricalFiction"
+                    style="@style/CategoryChipStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Historical Fiction"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipFantasy"
+                    style="@style/CategoryChipStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Fantasy"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipHorror"
+                    style="@style/CategoryChipStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Horror"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipPoetry"
+                    style="@style/CategoryChipStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Poetry"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipHumor"
+                    style="@style/CategoryChipStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Humor"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipParanormal"
+                    style="@style/CategoryChipStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Paranormal"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipMystery"
+                    style="@style/CategoryChipStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Mystery"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipAdventure"
+                    style="@style/CategoryChipStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Adventure"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipContemporaryLit"
+                    style="@style/CategoryChipStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Contemporary Lit"/>
+            </com.google.android.material.chip.ChipGroup>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
+
+    <!-- 底栏固定 -->
+<include
+android:id="@+id/bottom_nav_include"
+layout="@layout/view_bottom_nav"
+android:layout_width="0dp"
+android:layout_height="wrap_content"
+app:layout_constraintStart_toStartOf="parent"
+app:layout_constraintEnd_toEndOf="parent"
+app:layout_constraintBottom_toBottomOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>

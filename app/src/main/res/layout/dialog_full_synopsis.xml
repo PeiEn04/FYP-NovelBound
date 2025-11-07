@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_bottomsheet_rounded"
+    android:clipToOutline="true"
+    android:paddingTop="8dp"
+    android:paddingBottom="16dp"
+    android:paddingHorizontal="16dp">
+
+    <!-- 顶部标题行 -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp">
+
+        <ImageButton
+            android:id="@+id/btnCollapse"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_alignParentStart="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_arrow_down"
+            android:contentDescription="Close"
+            app:tint="@color/black" />
+
+        <TextView
+            android:id="@+id/synopsisHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:text="Synopsis"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black" />
+    </RelativeLayout>
+
+    <!-- 可滚动简介内容 -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="vertical">
+
+        <TextView
+            android:id="@+id/fullSynopsisText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:textColor="@color/black"
+            android:paddingBottom="8dp" />
+    </ScrollView>
+
+    <!-- 阅读按钮 -->
+    <Button
+        android:id="@+id/readContextButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Read the Context"
+        android:layout_marginTop="8dp"
+        android:textAllCaps="false"
+        android:backgroundTint="@color/orange05"
+        android:textColor="@color/white"
+        android:paddingVertical="10dp"
+        android:textSize="16sp" />
+
+</LinearLayout>

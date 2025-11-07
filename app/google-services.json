@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "903908356923",
+    "project_id": "novel-app-8a73a",
+    "storage_bucket": "novel-app-8a73a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:903908356923:android:e96f0fe76680c5d9327d1e",
+        "android_client_info": {
+          "package_name": "com.example.novelapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPNxoqQV0cFoM8KDMBmh0AJqCJpcVcYWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

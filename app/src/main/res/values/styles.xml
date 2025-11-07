@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="styleRoundedCornersImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20%</item>
+    </style>
+
+    <style name="RoundedImageSmall">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="BottomSheetDialogTheme" parent="Theme.Design.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/ShapeAppearanceOverlay.BottomSheetDialog</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.BottomSheetDialog" parent="">
+        <item name="android:background">@drawable/bg_bottomsheet_rounded</item>
+    </style>
+
+        <!-- 类别页 Chip 的统一样式 -->
+        <style name="CategoryChipStyle" parent="Widget.MaterialComponents.Chip.Action">
+            <!-- 尺寸 -->
+            <item name="chipMinHeight">40dp</item>             <!-- 想更“厚实”可调 44dp -->
+            <item name="android:textSize">14sp</item>
+            <item name="android:includeFontPadding">false</item>
+            <item name="android:paddingStart">14dp</item>
+            <item name="android:paddingEnd">14dp</item>
+
+            <!-- 圆角（更方一些） -->
+            <item name="shapeAppearanceOverlay">@style/CategoryChipShape</item>
+            <!-- 兼容旧版 MDC 的写法（两者会取其一生效） -->
+            <item name="chipCornerRadius">15dp</item>
+
+            <!-- 颜色（浅灰底/深灰字） -->
+            <item name="chipBackgroundColor">@color/gray08</item>
+            <item name="chipStrokeWidth">0dp</item>
+            <item name="android:textColor">@color/black</item>
+
+            <!-- 保证触控面积充足 -->
+            <item name="ensureMinTouchTargetSize">true</item>
+        </style>
+
+        <!-- 只负责圆角 -->
+        <style name="CategoryChipShape">
+            <item name="cornerFamily">rounded</item>
+            <item name="cornerSize">15dp</item>                  <!-- 想再“方”一点可调 6dp -->
+        </style>
+
+    <style name="FilterChip" parent="Widget.MaterialComponents.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_bg_selector</item>
+        <item name="chipStrokeColor">@color/chip_stroke_selector</item>
+        <item name="android:textColor">@color/chip_text_selector</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="checkedIconVisible">true</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+</resources>

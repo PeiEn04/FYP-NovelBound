@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_bottomsheet_rounded"
+    android:paddingHorizontal="24dp"
+    android:paddingTop="20dp"
+    android:paddingBottom="24dp"
+    android:clipToOutline="true">
+
+    <!-- ========== Font Size Row ========== -->
+    <LinearLayout
+        android:id="@+id/fontSizeRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:id="@+id/textFontTitle"
+            android:layout_width="130dp"
+            android:layout_height="wrap_content"
+            android:text="Font Size"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/fontSizeLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageButton
+                android:id="@+id/btnDecreaseFont"
+                android:layout_width="52dp"
+                android:layout_height="40dp"
+                android:background="@drawable/tag_background"
+                android:src="@drawable/ic_text_decrease"
+                android:contentDescription="Decrease font size"
+                android:scaleType="centerInside"
+                app:tint="@color/black" />
+
+            <TextView
+                android:id="@+id/textFontSize"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="21"
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:layout_marginHorizontal="20dp" />
+
+            <ImageButton
+                android:id="@+id/btnIncreaseFont"
+                android:layout_width="52dp"
+                android:layout_height="40dp"
+                android:background="@drawable/tag_background"
+                android:src="@drawable/ic_text_increase"
+                android:contentDescription="Increase font size"
+                android:scaleType="centerInside"
+                app:tint="@color/black" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- ========== Background Row ========== -->
+    <LinearLayout
+        android:id="@+id/backgroundRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/textBackgroundTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Background"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_weight="1" />
+
+        <LinearLayout
+            android:id="@+id/backgroundColorContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end">
+
+            <View
+                android:id="@+id/bgColor1"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/bg_circle" />
+
+            <View
+                android:id="@+id/bgColor2"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/bg_circle" />
+
+            <View
+                android:id="@+id/bgColor3"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/bg_circle" />
+
+            <View
+                android:id="@+id/bgColor4"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/bg_circle" />
+
+            <View
+                android:id="@+id/bgColor5"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/bg_circle" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>
